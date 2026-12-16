@@ -1,9 +1,10 @@
 {
   "name": "cleardocket-mcp",
+  "mcpName": "io.github.kaidos1111/cleardocket-mcp",
   "version": "1.0.0",
   "type": "module",
   "license": "MIT",
-  "description": "Model Context Protocol (MCP) server & stdio bridge for U.S. FDA 510(k) clearances, Class I-III recalls, and MAUDE adverse-event intelligence via ClearDocket.",
+  "description": "Model Context Protocol (MCP) server & stdio bridge for 15,000+ U.S. FDA 510(k) clearances, Class I-III recalls, and MAUDE adverse-event intelligence via ClearDocket.",
   "bin": {
     "cleardocket-mcp": "./bin/cleardocket-mcp.mjs"
   },
