@@ -1,0 +1,33 @@
+{
+  "name": "cleardocket-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Model Context Protocol (MCP) server & stdio bridge for U.S. FDA 510(k) clearances, Class I-III recalls, and MAUDE adverse-event intelligence via ClearDocket.",
+  "bin": {
+    "cleardocket-mcp": "./bin/cleardocket-mcp.mjs"
+  },
+  "exports": "./src/bridge.mjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "homepage": "https://cleardocket.paran.app/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaidos1111/cleardocket-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "fda",
+    "openfda",
+    "510k",
+    "medical-devices",
+    "recalls",
+    "maude",
+    "regulatory-affairs"
+  ]
+}
