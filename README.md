@@ -74,6 +74,7 @@ npx -y github:kaidos1111/cleardocket-mcp --tool get_recent_recalls --args '{"cla
 ## Related ClearDocket Web Tools
 
 - **2026 FDA 510(k) Review Speed & Recall Report:** [`https://cleardocket.paran.app/report/2026-fda-510k-review-times`](https://cleardocket.paran.app/report/2026-fda-510k-review-times)
+- **2026 FDA Class I Recalls & Root Cause Report:** [`https://cleardocket.paran.app/report/2026-fda-class-1-recalls`](https://cleardocket.paran.app/report/2026-fda-class-1-recalls)
 - **20 FDA Medical Specialty Panel Benchmarks:** [`https://cleardocket.paran.app/panels`](https://cleardocket.paran.app/panels)
 - **Side-by-Side 510(k) Predicate Risk Comparator:** [`https://cleardocket.paran.app/compare`](https://cleardocket.paran.app/compare)
 - **Live Daily Diff RSS Feeds:** [`https://cleardocket.paran.app/feed.xml`](https://cleardocket.paran.app/feed.xml)
