@@ -14,13 +14,19 @@ export async function callRemoteMcp({
   };
   const cleanKey = String(apiKey || '').trim();
   if (cleanKey) {
+    const parsedUrl = new URL(endpointUrl);
+    const isLocal = parsedUrl.hostname === '127.0.0.1' || parsedUrl.hostname === 'localhost';
+    if (parsedUrl.protocol !== 'https:' && !(isLocal && parsedUrl.protocol === 'http:')) {
+      throw new Error('Refusing to send CLEARDOCKET_API_KEY over non-HTTPS endpoint');
+    }
     headers.Authorization = `Bearer ${cleanKey}`;
   }
 
   const res = await fetchImpl(endpointUrl, {
     method: 'POST',
     headers,
-    body: JSON.stringify(payload)
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(30_000)
   });
 
   const text = await res.text();
